@@ -315,5 +315,4 @@ Built with React, Vite, Tailwind CSS & TensorFlow.js • **CartSphere**
 
 </div>
 
-# CartSphere
-A modern full-stack e-commerce shopping platform.
+
